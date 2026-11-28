@@ -8,11 +8,17 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
-    "mcp[cli]>=2.3.0",
+    "asyncio>=4.0.0",
+    "httpx>=0.28.1",
+    "langchain-google-genai>=4.5.2",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.5",
+    "mcp-use>=1.7.1",
+    "mcp[cli]<2",
 ]
 
 [project.scripts]
-mcp = "mcp:main"
+mcp-learning = "mcp_learning:main"
 
 [build-system]
 requires = ["uv_build>=0.12.22,<0.13.0"]
